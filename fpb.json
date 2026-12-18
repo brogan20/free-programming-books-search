@@ -46609,6 +46609,11 @@
                                  ]
                               },
                               {
+                                 "url": "https://github.com/DataTalksClub/llm-zoomcamp",
+                                 "title": "LLM Zoomcamp",
+                                 "author": "DataTalks.Club"
+                              },
+                              {
                                  "url": "https://learn.activeloop.ai/courses/rag",
                                  "title": "Retrieval Augmented Generation for Production with LangChain & LlamaIndex",
                                  "author": "Activeloop",
